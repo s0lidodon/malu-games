@@ -1,0 +1,7 @@
+# Generated catalog and cached third-party artwork are built in Actions.
+dist/catalog.js
+dist/assets/games/
+__pycache__/
+*.pyc
+qa/
+.openai/

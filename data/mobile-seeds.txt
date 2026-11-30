@@ -1,0 +1,50 @@
+989673964|王者荣耀|moba|Honor of Kings,王者|https://pvp.qq.com/
+1321803705|和平精英|competitivefps|吃鸡|https://gp.qq.com/
+1642894547|三角洲行动|competitivefps|Delta Force|https://df.qq.com/
+6535673811|无畏契约：源能行动|competitivefps|Valorant Mobile|https://valm.qq.com/
+791532221|开心消消乐|casual|消消乐|
+1544884479|蛋仔派对|party|蛋仔|https://party.163.com/
+955396648|火影忍者手游|action|Naruto|https://hyrz.qq.com/
+995122577|地铁跑酷|runner|Subway Surfers|
+446324234|欢乐斗地主|board|斗地主|https://hlddz.qq.com/
+1243986797|我的世界：移动版|sandbox|Minecraft,MC|https://mc.163.com/
+1478101301|金铲铲之战|autochess|金铲铲,TFT|https://jcc.qq.com/
+1170455562|迷你世界|sandbox|Mini World|
+1235504705|QQ飞车手游|racing|QQ Speed|https://speedm.qq.com/
+1455054000|英雄联盟手游|moba|LOL手游,Wild Rift|https://lolm.qq.com/
+1042545880|穿越火线：枪战王者|competitivefps|CF手游|https://cfm.qq.com/
+639516529|植物大战僵尸2|tower|PVZ2,植物大战僵尸|
+6475668638|燕云十六声|actionstory|Where Winds Meet|https://www.yysls.cn/
+6544797261|超自然行动组|horrorcoop|超自然|
+6738345439|飞机大厨|management|Airplane Chefs|
+1330863325|第五人格|horrorpvp|Identity V|https://id5.163.com/
+1595603316|部落冲突|management|Clash of Clans,COC|
+1344733855|光·遇|cozy|Sky,光遇|https://sky.163.com/
+1454809109|Phigros|rhythm|屁股肉|
+1505445106|暗区突围|competitivefps|Arena Breakout|https://aqtw.qq.com/
+1467190251|原神|gacha|Genshin Impact|https://ys.mihoyo.com/
+1184159988|元气骑士|rogueaction|Soul Knight|https://www.chillyroom.com/zh/soul-knight
+1498874997|巅峰极速|racing|Racing Master|https://race.163.com/
+1488410151|使命召唤手游|competitivefps|CODM,Call of Duty Mobile|https://codm.qq.com/
+940547441|梦幻西游手游|mmorpg|梦幻西游|https://my.163.com/
+1123876959|保卫萝卜4|tower|萝卜|
+1146465836|登山赛车2|racing|Hill Climb Racing 2|
+1561903786|心动小镇|cozy|Heartopia|https://town.xd.cn/
+1612426573|梦想城镇|management|Township|
+1305599559|FC足球世界|sport|FIFA足球世界|https://fcm.qq.com/
+493901993|节奏大师|rhythm|Rhythm Master|
+407413403|三国杀|board|Sanguosha|
+6502622479|无限暖暖|gacha|Infinity Nikki|https://infinitynikki.nuanpaper.com/
+909211092|率土之滨|grandstrategy|率土|https://stzb.163.com/
+1504236603|荒野乱斗|competitiveaction|Brawl Stars|
+1606359076|绝区零|gacha|Zenless Zone Zero,ZZZ|https://zzz.mihoyo.com/
+6755228041|潜水员戴夫|cozy|Dave the Diver|
+1134805859|迷失岛|puzzle|ISOLAND|
+1544722749|拣爱|narrative|LoveChoice|
+1238778050|纪念碑谷2|puzzle|Monument Valley 2|
+1551596643|模拟地铁|management|Mini Metro|
+6749542417|迷雾北境|rts|Bad North|
+598581396|王国保卫战：前线|tower|Kingdom Rush Frontiers|
+1476649036|帕斯卡契约|souls|Pascal’s Wager|
+982227026|聚爆|action|Implosion|
+1077639630|说剑|action|The Swords|
